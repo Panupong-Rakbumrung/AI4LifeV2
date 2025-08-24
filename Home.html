@@ -1,0 +1,143 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Home</title>
+<style type="text/css">
+
+@font-face {
+  font-family: 'Sukhumvit Set';
+  src: url('sukhumvit-set-text.ttf') format('truetype');
+}
+
+body, td, th {
+  font-family: 'Sukhumvit Set', sans-serif;
+}
+
+.navbar {
+  background-color: #2084c4;
+  padding: 10px 0;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li a {
+  text-decoration: none;
+  color: #FFF;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+
+.navbar li a:hover {
+  color: #FFF;
+  text-shadow: 0 0 8px #ffffff;
+}
+header img,
+footer img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.button-background {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto; /* no top margin */
+  background-color: #007BFF;
+  box-sizing: border-box;
+  padding: 0 0 40px 0; /* space at bottom only */
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 0 20px;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.media-grid img:nth-child(1) { grid-row: 1; grid-column: 1; }
+.media-grid img:nth-child(2) { grid-row: 1; grid-column: 2; }
+.media-grid img:nth-child(3) { grid-row: 2; grid-column: 1; }
+.media-grid video          { grid-row: 2; grid-column: 2; }
+.media-grid img:nth-child(5) { grid-row: 3; grid-column: 1; }
+.media-grid img:nth-child(6) { grid-row: 3; grid-column: 2; }
+
+.media-grid img,
+.media-grid video {
+  width: 100%;
+  max-width: 440px; /* keep media tidy in columns */
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+
+header, main, footer {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+header {
+  padding-bottom: 30px; /* adds space between header and images */
+}
+  
+body,td,th {
+	font-family: "Sukhumvit Set";
+}
+body {
+	background-image: url(Images/PNG/Background%20ProMax.png);
+	background-repeat: repeat;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="button-background" style="position: relative;">
+    <header>
+        <img src="Images/GIF/Header.gif" alt="Header" />
+        <nav class="navbar">
+          <ul>
+            <li><a href="AboutAI.html">AI คืออะไร</a></li>
+            <li><a href="#">AI ในชีวิตประจำวัน</a></li>
+            <li><a href="#">ข้อดี-ข้อเสียของ AI</a></li>
+            <li><a href="#">อณาคตของ AI</a></li>
+          </ul>
+        </nav>
+    </header>
+    <div class="media-grid">
+      <img src="Images/Gallery/1.jpg" >
+      <img src="Images/Gallery/2.jpg" >
+      <img src="Images/Gallery/3.jpg" >
+      <img src="Images/Gallery/4.jpg" >
+      <img src="Images/Gallery/5.jpg" >
+      <video src="images/MP4/ถามให้รู้ _ AI คือใครกันนะ _.mp4" controls></video>
+          <video controls poster="Images/PNG/thumbnail.png">
+      <source src="Images/MP4/ถามให้รู้ _ AI คือใครกันนะ _.mp4" type="video/mp4">
+    </video>
+    </div>
+</div>
+
+<footer>
+    <img src="Images/PNG/Footer.png" alt="Footer" />
+</footer>
+
+</body>
+</html>
